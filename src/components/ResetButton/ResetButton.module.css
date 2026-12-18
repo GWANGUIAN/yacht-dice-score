@@ -1,0 +1,81 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 20px 16px 32px;
+}
+
+.resetBtn {
+  padding: 12px 32px;
+  border: 1px solid var(--color-border);
+  background: #000000;
+  color: var(--color-text-muted);
+  font-size: 9px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.resetBtn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  box-shadow: var(--glow-purple);
+}
+
+.confirm {
+  text-align: center;
+  background: #0a0a0a;
+  border: 1px solid var(--color-border);
+  padding: 20px 24px;
+}
+
+.confirmText {
+  margin: 0 0 16px;
+  font-size: 10px;
+  color: var(--color-text);
+}
+
+.confirmButtons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.confirmYes,
+.confirmYesAll,
+.confirmNo {
+  padding: 10px 16px;
+  border: 1px solid var(--color-border);
+  font-size: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.confirmYes {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #000000;
+}
+
+.confirmYesAll {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #000000;
+}
+
+.confirmNo {
+  background: #000000;
+  color: var(--color-text-muted);
+}
+
+.confirmYes:hover {
+  box-shadow: var(--glow-purple);
+}
+
+.confirmYesAll:hover {
+  box-shadow: var(--glow-green);
+}
+
+.confirmNo:hover {
+  border-color: var(--color-text-muted);
+  color: var(--color-text);
+}

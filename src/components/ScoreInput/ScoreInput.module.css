@@ -1,0 +1,120 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.modal {
+  background: #0a0a0a;
+  border: 1px solid var(--color-primary);
+  padding: 20px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 70vh;
+  overflow-y: auto;
+  animation: slideUp 0.2s ease;
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.2);
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.categoryLabel {
+  font-size: 11px;
+  color: var(--color-primary);
+  text-shadow: var(--glow-green);
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  padding: 4px 8px;
+  line-height: 1;
+}
+
+.closeBtn:hover {
+  color: var(--color-primary);
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+  gap: 6px;
+}
+
+.valueBtn {
+  padding: 10px 4px;
+  border: 1px solid var(--color-border);
+  background: #000000;
+  font-size: 12px;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: var(--font-mono);
+}
+
+.valueBtn:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--glow-green);
+}
+
+.valueBtnActive {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #000000;
+  box-shadow: var(--glow-green);
+}
+
+.valueBtnZero {
+  color: var(--color-text-muted);
+}
+
+.clearBtn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid var(--color-accent-dim);
+  background: #0a000a;
+  color: var(--color-accent);
+  font-size: 9px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.clearBtn:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--glow-purple);
+}
+
+@media (min-width: 769px) {
+  .overlay {
+    align-items: center;
+  }
+
+  .modal {
+    max-width: 420px;
+  }
+}

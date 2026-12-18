@@ -1,0 +1,162 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  60% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@keyframes neonGlow {
+  0%, 100% { text-shadow: 0 0 10px rgba(57, 255, 20, 0.6), 0 0 20px rgba(57, 255, 20, 0.3); }
+  50% { text-shadow: 0 0 20px rgba(57, 255, 20, 1), 0 0 40px rgba(57, 255, 20, 0.6), 0 0 80px rgba(57, 255, 20, 0.3); }
+}
+
+.modal {
+  text-align: center;
+  padding: 40px 32px;
+  animation: scaleIn 0.5s ease;
+}
+
+.trophy {
+  font-size: 64px;
+  margin-bottom: 16px;
+  animation: blink 1.5s ease infinite;
+}
+
+.title {
+  font-size: 24px;
+  color: var(--color-primary);
+  margin: 0 0 24px;
+  animation: neonGlow 2s ease infinite;
+  letter-spacing: 6px;
+}
+
+.winnerCard {
+  background: #000000;
+  border: 2px solid var(--color-primary);
+  padding: 24px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 0 30px rgba(57, 255, 20, 0.2), inset 0 0 30px rgba(57, 255, 20, 0.05);
+}
+
+.winnerLabel {
+  font-size: 8px;
+  color: var(--color-text-muted);
+  margin: 0 0 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.winnerName {
+  font-size: 18px;
+  color: var(--color-primary);
+  margin: 0 0 12px;
+  text-shadow: var(--glow-green);
+}
+
+.winnerScore {
+  font-size: 36px;
+  color: var(--color-text);
+  margin: 0;
+  font-family: var(--font-mono);
+  text-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+}
+
+.scoreSuffix {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-left: 4px;
+}
+
+.rankings {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.rankItem {
+  background: #000000;
+  border: 1px solid var(--color-accent-dim);
+  padding: 10px 16px;
+  min-width: 100px;
+}
+
+.rankPosition {
+  font-size: 8px;
+  color: var(--color-accent);
+  margin: 0 0 6px;
+}
+
+.rankName {
+  font-size: 9px;
+  color: var(--color-text);
+  margin: 0 0 4px;
+}
+
+.rankScore {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin: 0;
+  font-family: var(--font-mono);
+}
+
+.newGameBtn {
+  padding: 14px 40px;
+  border: 2px solid var(--color-primary);
+  background: var(--color-primary);
+  color: #000000;
+  font-size: 12px;
+  font-family: var(--font-game);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  letter-spacing: 3px;
+}
+
+.newGameBtn:hover {
+  background: var(--color-primary-light);
+  border-color: var(--color-primary-light);
+  box-shadow: var(--glow-green);
+}
+
+@media (max-width: 768px) {
+  .modal {
+    padding: 32px 20px;
+  }
+
+  .trophy {
+    font-size: 48px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .winnerName {
+    font-size: 14px;
+  }
+
+  .winnerScore {
+    font-size: 28px;
+  }
+}

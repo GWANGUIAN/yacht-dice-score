@@ -1,0 +1,10 @@
+@font-face {
+  font-family: Galmuri11;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 150%;
+  src: local('Galmuri11 Regular'),
+       url('galmuri/dist/Galmuri11.woff2') format('woff2'),
+       url('galmuri/dist/Galmuri11.ttf') format('truetype');
+}
