@@ -38,6 +38,63 @@
   font-size: 17px;
 }
 
+.pop .value {
+  display: inline-block;
+}
+
+.pop {
+  animation: cellFlash 0.5s ease;
+}
+
+.pop .value {
+  animation: valuePop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.max {
+  animation: cellMax 0.9s ease;
+}
+
+.max .value {
+  display: inline-block;
+  color: var(--color-text-bright);
+  animation: valuePop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.shake {
+  animation: cellShake 0.4s ease;
+}
+
+.shake .value {
+  color: var(--color-text-muted);
+}
+
+@keyframes valuePop {
+  0% { transform: scale(0.2); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes cellFlash {
+  0% { box-shadow: inset 0 0 0 2px var(--color-primary), inset 0 0 20px rgba(57, 255, 20, 0.5); }
+  100% { box-shadow: inset 0 0 0 0 transparent; }
+}
+
+@keyframes cellMax {
+  0%, 50% { box-shadow: inset 0 0 0 2px #ffd700, inset 0 0 28px rgba(255, 215, 0, 0.6); }
+  100% { box-shadow: inset 0 0 0 0 transparent; }
+}
+
+@keyframes cellShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pop, .pop .value, .max, .max .value, .shake { animation: none; }
+}
+
 @media (max-width: 768px) {
   .cell {
     padding: 11px 6px;

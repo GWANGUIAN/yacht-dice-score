@@ -1,0 +1,107 @@
+.layer {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 150;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.flash::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255, 215, 0, 0.35) 0%, rgba(0, 0, 0, 0.75) 70%);
+  animation: flashIn 2.6s ease forwards;
+}
+
+@keyframes flashIn {
+  0% { opacity: 0; }
+  8% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.banner {
+  position: relative;
+  text-align: center;
+  padding: 28px 44px;
+  background: rgba(0, 0, 0, 0.92);
+  border: 3px solid currentColor;
+  animation-name: bannerLife;
+  animation-timing-function: ease;
+  animation-fill-mode: forwards;
+}
+
+@keyframes bannerLife {
+  0% { transform: scale(0.3) rotate(-6deg); opacity: 0; }
+  12% { transform: scale(1.12) rotate(2deg); opacity: 1; }
+  20% { transform: scale(1) rotate(0); }
+  82% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(0.9) translateY(-30px); opacity: 0; }
+}
+
+.green {
+  color: var(--color-primary);
+  box-shadow: 0 0 30px rgba(57, 255, 20, 0.5), inset 0 0 20px rgba(57, 255, 20, 0.15);
+}
+
+.purple {
+  color: var(--color-accent-light);
+  box-shadow: 0 0 30px rgba(184, 41, 221, 0.5), inset 0 0 20px rgba(184, 41, 221, 0.15);
+}
+
+.gold {
+  color: #ffd700;
+  box-shadow: 0 0 50px rgba(255, 215, 0, 0.6), inset 0 0 30px rgba(255, 215, 0, 0.2);
+}
+
+.player {
+  font-size: 14px;
+  color: var(--color-text-bright);
+  margin-bottom: 14px;
+  letter-spacing: 2px;
+}
+
+.title {
+  font-size: 40px;
+  letter-spacing: 4px;
+  text-shadow: 0 0 12px currentColor, 0 0 30px currentColor;
+  white-space: nowrap;
+}
+
+.char {
+  display: inline-block;
+  animation: charJump 0.6s ease both;
+}
+
+@keyframes charJump {
+  0% { transform: translateY(30px); opacity: 0; }
+  60% { transform: translateY(-10px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.sub {
+  margin-top: 14px;
+  font-size: 22px;
+  color: var(--color-text-bright);
+  animation: subPulse 0.8s ease infinite alternate;
+}
+
+@keyframes subPulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+
+@media (max-width: 768px) {
+  .banner { padding: 20px 24px; }
+  .title { font-size: 22px; letter-spacing: 2px; }
+  .player { font-size: 11px; }
+  .sub { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner, .char, .sub, .flash::before { animation: none !important; }
+}

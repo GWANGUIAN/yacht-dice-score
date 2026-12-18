@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { ScoreCategory } from '../../types/game';
 import ScoreInput from '../ScoreInput/ScoreInput';
+import { getCategoryInfo } from '../../constants/scoring';
 import styles from './ScoreCell.module.css';
 
 interface ScoreCellProps {
@@ -15,6 +16,16 @@ interface ScoreCellProps {
 
 export default function ScoreCell({ category, value, section, isActive, onSetScore, onClearScore }: ScoreCellProps) {
   const [editing, setEditing] = useState(false);
+  const [anim, setAnim] = useState<'pop' | 'shake' | 'max' | null>(null);
+  const [prevValue, setPrevValue] = useState(value);
+
+  // Trigger an entry animation whenever a new score lands in this cell
+  if (prevValue !== value) {
+    setPrevValue(value);
+    if (value !== null) {
+      setAnim(value === 0 ? 'shake' : value === getCategoryInfo(category).maxScore ? 'max' : 'pop');
+    }
+  }
 
   const handleSubmit = (val: number) => {
     if (onSetScore(val)) {
@@ -29,7 +40,8 @@ export default function ScoreCell({ category, value, section, isActive, onSetSco
 
   return (
     <td
-      className={`${styles.cell} ${styles[section]} ${value !== null ? styles.filled : styles.empty} ${isActive ? styles.active : ''}`}
+      className={`${styles.cell} ${styles[section]} ${value !== null ? styles.filled : styles.empty} ${isActive ? styles.active : ''} ${anim ? styles[anim] : ''}`}
+      onAnimationEnd={() => setAnim(null)}
       onClick={() => setEditing(true)}
     >
       {value !== null ? (

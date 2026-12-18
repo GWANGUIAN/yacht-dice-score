@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import confetti from 'canvas-confetti';
 import type { Player, PlayerScores } from '../../types/game';
 import { calcGrandTotal } from '../../utils/scoring';
@@ -16,6 +16,22 @@ export default function GameOver({ players, scores, onNewGame }: GameOverProps) 
     .sort((a, b) => b.total - a.total);
 
   const winner = ranked[0];
+  const [shownScore, setShownScore] = useState(0);
+
+  useEffect(() => {
+    const target = winner.total;
+    const duration = 1400;
+    const start = performance.now();
+    let raf = 0;
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      setShownScore(Math.round(target * eased));
+      if (t < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [winner.total]);
 
   useEffect(() => {
     const duration = 3000;
@@ -63,7 +79,7 @@ export default function GameOver({ players, scores, onNewGame }: GameOverProps) 
           <p className={styles.winnerLabel}>우승</p>
           <p className={styles.winnerName}>{winner.name}</p>
           <p className={styles.winnerScore}>
-            {winner.total}
+            {shownScore}
             <span className={styles.scoreSuffix}>점</span>
           </p>
         </div>
@@ -71,7 +87,7 @@ export default function GameOver({ players, scores, onNewGame }: GameOverProps) 
         {ranked.length > 1 && (
           <div className={styles.rankings}>
             {ranked.slice(1).map((p, i) => (
-              <div key={p.id} className={styles.rankItem}>
+              <div key={p.id} className={styles.rankItem} style={{ animationDelay: `${0.6 + i * 0.12}s` }}>
                 <p className={styles.rankPosition}>{i + 2}위</p>
                 <p className={styles.rankName}>{p.name}</p>
                 <p className={styles.rankScore}>{p.total}</p>
