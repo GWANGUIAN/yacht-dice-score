@@ -1,7 +1,7 @@
 .wrapper {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
-  padding: 0 12px;
+  padding: 0 17px;
 }
 
 .table {
@@ -10,7 +10,7 @@
   border-spacing: 0;
   background: #000000;
   overflow: hidden;
-  min-width: 500px;
+  min-width: 700px;
   border: 1px solid var(--color-border);
 }
 
@@ -21,20 +21,20 @@
   z-index: 10;
   background: var(--color-primary);
   color: #000000;
-  font-size: 12px;
-  padding: 14px 10px;
+  font-size: 17px;
+  padding: 20px 14px;
   text-align: left;
-  min-width: 120px;
+  min-width: 168px;
   white-space: nowrap;
 }
 
 .playerHeader {
   background: #000000;
   color: var(--color-primary);
-  font-size: 11px;
-  padding: 14px 6px;
+  font-size: 15px;
+  padding: 20px 8px;
   text-align: center;
-  min-width: 70px;
+  min-width: 98px;
   border-bottom: 2px solid var(--color-primary);
   border-left: 1px solid var(--color-border);
   overflow: hidden;
@@ -43,7 +43,7 @@
 .playerHeaderContent {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }
 
 .dragHandle {
@@ -77,23 +77,23 @@
 .dragOverlay {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 10px 12px;
+  gap: 8px;
+  padding: 14px 17px;
   background: #000000;
   border: 2px solid var(--color-primary);
   color: var(--color-primary);
-  font-size: 13px;
+  font-size: 18px;
   font-family: var(--font-game);
   white-space: nowrap;
-  box-shadow: 0 0 20px rgba(57, 255, 20, 0.5), 0 0 40px rgba(57, 255, 20, 0.2);
+  box-shadow: 0 0 28px rgba(57, 255, 20, 0.5), 0 0 56px rgba(57, 255, 20, 0.2);
 }
 
 .playerName {
   cursor: pointer;
-  padding: 2px 4px;
+  padding: 2px 6px;
   transition: color 0.15s ease;
   display: inline-block;
-  max-width: 90px;
+  max-width: 126px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -124,12 +124,12 @@
 }
 
 .nameInput {
-  width: 70px;
-  padding: 2px 4px;
+  width: 98px;
+  padding: 2px 6px;
   border: 1px solid var(--color-primary);
   background: #000000;
   color: var(--color-primary);
-  font-size: 10px;
+  font-size: 14px;
   text-align: center;
   outline: none;
   font-family: inherit;
@@ -142,10 +142,10 @@
 
 .sectionUpper,
 .sectionLower {
-  font-size: 11px;
-  letter-spacing: 3px;
+  font-size: 15px;
+  letter-spacing: 4px;
   text-transform: uppercase;
-  padding: 8px 10px !important;
+  padding: 11px 14px !important;
   text-align: left;
 }
 
@@ -164,8 +164,8 @@
   position: sticky;
   left: 0;
   z-index: 5;
-  padding: 10px 10px;
-  font-size: 12px;
+  padding: 14px 14px;
+  font-size: 17px;
   white-space: nowrap;
   border-bottom: 1px solid var(--color-border);
 }
@@ -173,7 +173,7 @@
 .catContent {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 11px;
 }
 
 .upperCategoryCell {
@@ -196,11 +196,11 @@
 }
 
 .catBadge {
-  font-size: 7px;
+  font-size: 10px;
   background: var(--color-accent);
   color: #000000;
-  padding: 2px 5px;
-  margin-left: 6px;
+  padding: 2px 7px;
+  margin-left: 8px;
   display: inline-block;
   vertical-align: middle;
 }
@@ -218,8 +218,8 @@
   position: sticky;
   left: 0;
   z-index: 5;
-  padding: 8px 10px;
-  font-size: 11px;
+  padding: 11px 14px;
+  font-size: 15px;
   background: #050505;
   color: var(--color-text-muted);
   white-space: nowrap;
@@ -229,8 +229,8 @@
 .bonusValue,
 .totalValue {
   text-align: center;
-  padding: 8px 6px;
-  font-size: 11px;
+  padding: 11px 8px;
+  font-size: 15px;
   font-family: var(--font-mono);
   background: #050505;
   color: var(--color-primary-dim);
@@ -238,7 +238,7 @@
 }
 
 .bonusProgress {
-  font-size: 8px;
+  font-size: 11px;
   color: var(--color-text-muted);
   opacity: 0.5;
 }
@@ -265,8 +265,8 @@
   position: sticky;
   left: 0;
   z-index: 5;
-  padding: 14px 10px;
-  font-size: 13px;
+  padding: 20px 14px;
+  font-size: 18px;
   background: var(--color-primary);
   color: #000000;
   white-space: nowrap;
@@ -274,47 +274,47 @@
 
 .grandTotalValue {
   text-align: center;
-  padding: 14px 6px;
-  font-size: 16px;
+  padding: 20px 8px;
+  font-size: 22px;
   font-family: var(--font-mono);
   background: #000000;
   color: var(--color-primary);
-  text-shadow: 0 0 10px rgba(57, 255, 20, 0.5);
+  text-shadow: 0 0 14px rgba(57, 255, 20, 0.5);
   border-left: 1px solid var(--color-border);
 }
 
 @media (max-width: 768px) {
   .wrapper {
-    padding: 0 8px;
+    padding: 0 11px;
   }
 
   .categoryHeader {
-    font-size: 10px;
-    padding: 10px 6px;
-    min-width: 100px;
+    font-size: 14px;
+    padding: 14px 8px;
+    min-width: 140px;
   }
 
   .playerHeader {
-    font-size: 8px;
-    padding: 10px 4px;
+    font-size: 11px;
+    padding: 14px 6px;
   }
 
   .playerName {
-    max-width: 56px;
-    font-size: 8px;
+    max-width: 78px;
+    font-size: 11px;
   }
 
   .nameInput {
-    width: 50px;
-    font-size: 10px;
+    width: 70px;
+    font-size: 14px;
   }
 
   .categoryCell {
-    font-size: 10px;
-    padding: 8px 6px;
+    font-size: 14px;
+    padding: 11px 8px;
   }
 
   .grandTotalValue {
-    font-size: 13px;
+    font-size: 18px;
   }
 }

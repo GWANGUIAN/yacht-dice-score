@@ -26,111 +26,111 @@
 }
 
 @keyframes neonGlow {
-  0%, 100% { text-shadow: 0 0 10px rgba(57, 255, 20, 0.6), 0 0 20px rgba(57, 255, 20, 0.3); }
-  50% { text-shadow: 0 0 20px rgba(57, 255, 20, 1), 0 0 40px rgba(57, 255, 20, 0.6), 0 0 80px rgba(57, 255, 20, 0.3); }
+  0%, 100% { text-shadow: 0 0 14px rgba(57, 255, 20, 0.6), 0 0 28px rgba(57, 255, 20, 0.3); }
+  50% { text-shadow: 0 0 28px rgba(57, 255, 20, 1), 0 0 56px rgba(57, 255, 20, 0.6), 0 0 112px rgba(57, 255, 20, 0.3); }
 }
 
 .modal {
   text-align: center;
-  padding: 40px 32px;
+  padding: 56px 45px;
   animation: scaleIn 0.5s ease;
 }
 
 .trophy {
-  font-size: 64px;
-  margin-bottom: 16px;
+  font-size: 90px;
+  margin-bottom: 22px;
   animation: blink 1.5s ease infinite;
 }
 
 .title {
-  font-size: 24px;
+  font-size: 34px;
   color: var(--color-primary);
-  margin: 0 0 24px;
+  margin: 0 0 34px;
   animation: neonGlow 2s ease infinite;
-  letter-spacing: 6px;
+  letter-spacing: 8px;
 }
 
 .winnerCard {
   background: #000000;
   border: 2px solid var(--color-primary);
-  padding: 24px 32px;
-  margin-bottom: 24px;
-  box-shadow: 0 0 30px rgba(57, 255, 20, 0.2), inset 0 0 30px rgba(57, 255, 20, 0.05);
+  padding: 34px 45px;
+  margin-bottom: 34px;
+  box-shadow: 0 0 42px rgba(57, 255, 20, 0.2), inset 0 0 42px rgba(57, 255, 20, 0.05);
 }
 
 .winnerLabel {
-  font-size: 8px;
+  font-size: 11px;
   color: var(--color-text-muted);
-  margin: 0 0 12px;
-  letter-spacing: 3px;
+  margin: 0 0 17px;
+  letter-spacing: 4px;
   text-transform: uppercase;
 }
 
 .winnerName {
-  font-size: 18px;
+  font-size: 25px;
   color: var(--color-primary);
-  margin: 0 0 12px;
+  margin: 0 0 17px;
   text-shadow: var(--glow-green);
 }
 
 .winnerScore {
-  font-size: 36px;
+  font-size: 50px;
   color: var(--color-text);
   margin: 0;
   font-family: var(--font-mono);
-  text-shadow: 0 0 10px rgba(57, 255, 20, 0.4);
+  text-shadow: 0 0 14px rgba(57, 255, 20, 0.4);
 }
 
 .scoreSuffix {
-  font-size: 14px;
+  font-size: 20px;
   color: var(--color-text-muted);
-  margin-left: 4px;
+  margin-left: 6px;
 }
 
 .rankings {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  margin-bottom: 32px;
+  gap: 17px;
+  margin-bottom: 45px;
 }
 
 .rankItem {
   background: #000000;
   border: 1px solid var(--color-accent-dim);
-  padding: 10px 16px;
-  min-width: 100px;
+  padding: 14px 22px;
+  min-width: 140px;
 }
 
 .rankPosition {
-  font-size: 8px;
+  font-size: 11px;
   color: var(--color-accent);
-  margin: 0 0 6px;
+  margin: 0 0 8px;
 }
 
 .rankName {
-  font-size: 9px;
+  font-size: 13px;
   color: var(--color-text);
-  margin: 0 0 4px;
+  margin: 0 0 6px;
 }
 
 .rankScore {
-  font-size: 14px;
+  font-size: 20px;
   color: var(--color-text-muted);
   margin: 0;
   font-family: var(--font-mono);
 }
 
 .newGameBtn {
-  padding: 14px 40px;
+  padding: 20px 56px;
   border: 2px solid var(--color-primary);
   background: var(--color-primary);
   color: #000000;
-  font-size: 12px;
+  font-size: 17px;
   font-family: var(--font-game);
   cursor: pointer;
   transition: all 0.15s ease;
-  letter-spacing: 3px;
+  letter-spacing: 4px;
 }
 
 .newGameBtn:hover {
@@ -141,22 +141,22 @@
 
 @media (max-width: 768px) {
   .modal {
-    padding: 32px 20px;
+    padding: 45px 28px;
   }
 
   .trophy {
-    font-size: 48px;
+    font-size: 67px;
   }
 
   .title {
-    font-size: 16px;
+    font-size: 22px;
   }
 
   .winnerName {
-    font-size: 14px;
+    font-size: 20px;
   }
 
   .winnerScore {
-    font-size: 28px;
+    font-size: 39px;
   }
 }

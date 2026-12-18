@@ -34,7 +34,7 @@ export const CATEGORIES: CategoryInfo[] = [
   { id: 'fullHouse', label: '풀하우스', section: 'lower', maxScore: 28, validValues: range(0, 28) },
   { id: 'smallStraight', label: 'S 스트레이트', section: 'lower', maxScore: 15, validValues: [0, 15] },
   { id: 'largeStraight', label: 'L 스트레이트', section: 'lower', maxScore: 30, validValues: [0, 30] },
-  { id: 'yacht', label: '야추', section: 'lower', maxScore: 50, validValues: [0, 50] },
+  { id: 'yacht', label: '요트', section: 'lower', maxScore: 50, validValues: [0, 50] },
 ];
 
 export function getCategoryInfo(id: ScoreCategory): CategoryInfo {

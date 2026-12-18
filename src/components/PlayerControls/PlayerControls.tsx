@@ -17,7 +17,7 @@ export default function PlayerControls({ playerCount, onAddPlayer, onRemoveLastP
         disabled={playerCount <= MIN_PLAYERS}
         aria-label="플레이어 제거"
       >
-        <UserMinus size={14} />
+        <UserMinus size={20} />
       </button>
       <span className={styles.count}>
         {playerCount}P
@@ -28,7 +28,7 @@ export default function PlayerControls({ playerCount, onAddPlayer, onRemoveLastP
         disabled={playerCount >= MAX_PLAYERS}
         aria-label="플레이어 추가"
       >
-        <UserPlus size={14} />
+        <UserPlus size={20} />
       </button>
     </div>
   );

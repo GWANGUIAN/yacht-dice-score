@@ -15,31 +15,31 @@
 }
 
 @keyframes slideUp {
-  from { transform: translateY(20px); opacity: 0; }
+  from { transform: translateY(28px); opacity: 0; }
   to { transform: translateY(0); opacity: 1; }
 }
 
 .modal {
   background: #0a0a0a;
   border: 1px solid var(--color-primary);
-  padding: 20px;
+  padding: 28px;
   width: 100%;
-  max-width: 480px;
+  max-width: 672px;
   max-height: 70vh;
   overflow-y: auto;
   animation: slideUp 0.2s ease;
-  box-shadow: 0 0 20px rgba(57, 255, 20, 0.2);
+  box-shadow: 0 0 28px rgba(57, 255, 20, 0.2);
 }
 
 .modalHeader {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 16px;
+  margin-bottom: 22px;
 }
 
 .categoryLabel {
-  font-size: 11px;
+  font-size: 15px;
   color: var(--color-primary);
   text-shadow: var(--glow-green);
 }
@@ -47,10 +47,10 @@
 .closeBtn {
   background: none;
   border: none;
-  font-size: 20px;
+  font-size: 28px;
   color: var(--color-text-muted);
   cursor: pointer;
-  padding: 4px 8px;
+  padding: 6px 11px;
   line-height: 1;
 }
 
@@ -60,15 +60,15 @@
 
 .buttonGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
-  gap: 6px;
+  grid-template-columns: repeat(auto-fill, minmax(67px, 1fr));
+  gap: 8px;
 }
 
 .valueBtn {
-  padding: 10px 4px;
+  padding: 14px 6px;
   border: 1px solid var(--color-border);
   background: #000000;
-  font-size: 12px;
+  font-size: 17px;
   color: var(--color-primary);
   cursor: pointer;
   transition: all 0.15s ease;
@@ -94,12 +94,12 @@
 .clearBtn {
   display: block;
   width: 100%;
-  margin-top: 12px;
-  padding: 10px;
+  margin-top: 17px;
+  padding: 14px;
   border: 1px solid var(--color-accent-dim);
   background: #0a000a;
   color: var(--color-accent);
-  font-size: 9px;
+  font-size: 13px;
   cursor: pointer;
   transition: all 0.15s ease;
 }
@@ -115,6 +115,6 @@
   }
 
   .modal {
-    max-width: 420px;
+    max-width: 588px;
   }
 }

@@ -2,16 +2,16 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 0 16px 12px;
+  gap: 17px;
+  padding: 0 22px 17px;
 }
 
 .btn {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 45px;
+  height: 45px;
   border: 1px solid var(--color-border);
   background: #000000;
   color: var(--color-primary);
@@ -31,10 +31,10 @@
 }
 
 .count {
-  font-size: 12px;
+  font-size: 17px;
   font-family: var(--font-game);
   color: var(--color-primary);
-  min-width: 30px;
+  min-width: 42px;
   text-align: center;
   text-shadow: var(--glow-green);
 }

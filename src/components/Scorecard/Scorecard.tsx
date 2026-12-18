@@ -70,7 +70,7 @@ function SortablePlayerHeader({ player, isActive, isDraggedItem, onRename, colWi
     >
       <div className={styles.playerHeaderContent}>
         <button className={styles.dragHandle} {...attributes} {...listeners}>
-          <GripVertical size={16} />
+          <GripVertical size={22} />
         </button>
         <PlayerName name={player.name} onRename={onRename} />
       </div>
@@ -156,7 +156,7 @@ export default function Scorecard({ state, currentTurn, onSetScore, onClearScore
               <DragOverlay dropAnimation={null}>
                 {activePlayer ? (
                   <div className={styles.dragOverlay}>
-                    <GripVertical size={12} />
+                    <GripVertical size={17} />
                     <span>{activePlayer.name}</span>
                   </div>
                 ) : null}
@@ -177,7 +177,7 @@ export default function Scorecard({ state, currentTurn, onSetScore, onClearScore
             <tr key={cat.id}>
               <td className={`${styles.categoryCell} ${styles.upperCategoryCell}`}>
                 <div className={styles.catContent}>
-                  {DICE_ICONS[cat.id] && (() => { const Icon = DICE_ICONS[cat.id]; return <Icon className={styles.catDice} size={16} />; })()}
+                  {DICE_ICONS[cat.id] && (() => { const Icon = DICE_ICONS[cat.id]; return <Icon className={styles.catDice} size={22} />; })()}
                   <span className={styles.catLabel}>{cat.label}</span>
                 </div>
               </td>
